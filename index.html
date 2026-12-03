@@ -51,7 +51,7 @@ if((Array.isArray(p.tasks)&&p.tasks.length)||p.outcome){const details=el("detail
 const linkURL=safeURL(p.link,true);if(linkURL){
 const id=(p.link.match(/#cdc-(\d{2})$/)||[])[1];const originals={"10":"CDC_Projet10_Samuel.docx","01":"CDC_Projet1_Samuel .pdf","02":"CDC_Projet2.pdf","03":"CDC_Projet3_Samuel.pdf","05":"CDC_Projet5_Samuel.pdf","06":"CDC_Projet6_Samuel (1).docx","07":"CDC_Projet7_Samuel (1)-2.docx","08":"CDC_Projet8_Samuel-1.docx"};
 if(id&&originals[id]){const original=originals[id];const ext=original.split(".").pop().toLowerCase();const full=el("a","btn",ext==="pdf"?"Ouvrir le CDC original (PDF)":"Télécharger le CDC original (Word)");full.href=encodeURIComponent(original);full.target="_blank";full.rel="noopener noreferrer";full.style.cssText="display:block;width:fit-content;color:#071524;margin-top:16px";if(ext==="docx")full.setAttribute("download",original);body.append(full);}
-const a=el("a","","Consulter les extraits du cahier des charges");a.href=linkURL;a.target="_blank";a.rel="noopener noreferrer";a.style.display="block";body.append(a);}
+}
 card.append(body);list.append(card);
 }
 filters.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.category===current)));
