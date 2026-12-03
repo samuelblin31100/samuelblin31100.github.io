@@ -48,7 +48,9 @@ if(imageURL){const im=el("img","project-cover");im.src=imageURL;im.alt=p.imageAl
 const body=el("div","project-body");const top=el("div","project-index");top.append(el("span","eyebrow",p.training||"Projet technique"),el("span","tag",p.category||"Autres"));body.append(top,el("h3","",p.title),el("p","",p.summary||""));
 if(Array.isArray(p.tools)){const tags=el("div","");p.tools.forEach(t=>tags.append(el("span","tag",t)));body.append(tags);}
 if((Array.isArray(p.tasks)&&p.tasks.length)||p.outcome){const details=el("details","");details.append(el("summary","","Voir la fiche technique"));if(Array.isArray(p.tasks)&&p.tasks.length){details.append(el("h4","","Actions réalisées"));const ul=el("ul","");p.tasks.forEach(t=>ul.append(el("li","",t)));details.append(ul);}if(p.outcome){details.append(el("h4","","Résultat"),el("p","project-outcome",p.outcome));}body.append(details);}
-const linkURL=safeURL(p.link,true);if(linkURL){const a=el("a","","Consulter le cahier des charges (extraits)");a.href=linkURL;a.target="_blank";a.rel="noopener noreferrer";body.append(a);}
+const linkURL=safeURL(p.link,true);if(linkURL){const a=el("a","","Consulter le cahier des charges (extraits)");a.href=linkURL;a.target="_blank";a.rel="noopener noreferrer";body.append(a);
+const id=(p.link.match(/#cdc-(\d{2})$/)||[])[1];const extensions={"01":"pdf","02":"pdf","03":"pdf","05":"pdf","06":"docx","07":"docx","08":"docx","10":"docx"};
+if(id&&extensions[id]){const original="CDC_Projet"+id+"."+extensions[id];fetch(original,{method:"HEAD",cache:"no-cache"}).then(response=>{if(!response.ok)return;const full=el("a","btn","Ouvrir le CDC original ("+extensions[id].toUpperCase()+")");full.href=original;full.target="_blank";full.rel="noopener noreferrer";full.style.cssText="display:block;width:fit-content;color:#071524;margin-top:16px";if(extensions[id]==="docx")full.setAttribute("download",original);body.insertBefore(full,a);a.style.display="block";}).catch(()=>{});}}
 card.append(body);list.append(card);
 }
 filters.querySelectorAll("button").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.category===current)));
