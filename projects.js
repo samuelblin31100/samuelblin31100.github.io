@@ -25,7 +25,8 @@ window.portfolioProjects = [
       "Déployer les services DNS, DHCP, Web, SFTP et l’environnement Wi-Fi.",
       "Documenter les configurations et réaliser des tests de connectivité et d’accès."
     ],
-    "outcome": "Les tests consignés dans le rapport indiquent que les sous-réseaux et les restrictions d’accès fonctionnent. Les accès Web, DNS et SFTP sont documentés."
+    "outcome": "Les tests consignés dans le rapport indiquent que les sous-réseaux et les restrictions d’accès fonctionnent. Les accès Web, DNS et SFTP sont documentés.",
+    "link": "cahiers-des-charges.html#cdc-01"
   },
   {
     "title": "Accès distant sécurisé par VPN",
@@ -50,7 +51,8 @@ window.portfolioProjects = [
       "Préparer les profils clients et installer le logiciel sur un poste de test.",
       "Documenter la connexion et la vérification de l’adresse attribuée dans le tunnel."
     ],
-    "outcome": "Le dossier présente la procédure de connexion client et de contrôle de l’adresse VPN. L’authentification multifacteur est identifiée comme une amélioration future."
+    "outcome": "Le dossier présente la procédure de connexion client et de contrôle de l’adresse VPN. L’authentification multifacteur est identifiée comme une amélioration future.",
+    "link": "cahiers-des-charges.html#cdc-02"
   },
   {
     "title": "Mise en place d’une DMZ",
@@ -76,7 +78,8 @@ window.portfolioProjects = [
       "Configurer les règles de filtrage et la redirection NAT selon les flux autorisés.",
       "Tester les accès Web, SFTP, base de données et Internet depuis les zones concernées."
     ],
-    "outcome": "Le rapport documente les tests d’accès aux services, la connectivité Internet des zones et la vérification de la redirection NAT."
+    "outcome": "Le rapport documente les tests d’accès aux services, la connectivité Internet des zones et la vérification de la redirection NAT.",
+    "link": "cahiers-des-charges.html#cdc-03"
   },
   {
     "title": "Sécurisation des accès Internet",
@@ -101,7 +104,8 @@ window.portfolioProjects = [
       "Configurer la journalisation et les règles du pare-feu.",
       "Déployer les paramètres proxy via GPO et empêcher leur modification par les utilisateurs."
     ],
-    "outcome": "Les tests finaux montrent l’application automatique des paramètres proxy, leur verrouillage et le blocage des catégories de sites testées."
+    "outcome": "Les tests finaux montrent l’application automatique des paramètres proxy, leur verrouillage et le blocage des catégories de sites testées.",
+    "link": "cahiers-des-charges.html#cdc-05"
   },
   {
     "title": "Supervision d’une infrastructure informatique",
@@ -127,7 +131,8 @@ window.portfolioProjects = [
       "Intégrer les métriques dans Prometheus et créer des tableaux de bord Grafana.",
       "Mettre en place des règles d’alerte pour surveiller les ressources et services."
     ],
-    "outcome": "Le dossier présente les tableaux de bord des équipements et services supervisés, ainsi que les règles d’alerte créées."
+    "outcome": "Le dossier présente les tableaux de bord des équipements et services supervisés, ainsi que les règles d’alerte créées.",
+    "link": "cahiers-des-charges.html#cdc-06"
   },
   {
     "title": "Automatisation du déploiement de GLPI",
@@ -154,7 +159,8 @@ window.portfolioProjects = [
       "Automatiser la configuration HTTPS, Fail2Ban et le pare-feu UFW.",
       "Exécuter le playbook et vérifier l’accès à l’interface GLPI."
     ],
-    "outcome": "Le rapport montre l’accès à GLPI depuis le navigateur, avec un certificat auto-signé dans la maquette, et documente les vérifications de sécurité."
+    "outcome": "Le rapport montre l’accès à GLPI depuis le navigateur, avec un certificat auto-signé dans la maquette, et documente les vérifications de sécurité.",
+    "link": "cahiers-des-charges.html#cdc-07"
   },
   {
     "title": "Détection d’intrusions et centralisation des journaux",
@@ -180,7 +186,8 @@ window.portfolioProjects = [
       "Transmettre les événements vers Graylog et organiser les flux de journaux.",
       "Analyser les traces obtenues lors de simulations contrôlées de trafic suspect."
     ],
-    "outcome": "Les journaux documentés montrent la détection de scans réseau et d’autres scénarios de test. L’envoi d’alertes par e-mail figure parmi les perspectives d’amélioration."
+    "outcome": "Les journaux documentés montrent la détection de scans réseau et d’autres scénarios de test. L’envoi d’alertes par e-mail figure parmi les perspectives d’amélioration.",
+    "link": "cahiers-des-charges.html#cdc-08"
   },
   {
     "title": "Audit et renforcement de la sécurité Active Directory",
@@ -206,6 +213,7 @@ window.portfolioProjects = [
       "Centraliser les événements de sécurité Windows dans Wazuh.",
       "Observer la détection de scénarios d’attaque simulés en laboratoire et configurer une réponse automatique."
     ],
-    "outcome": "Le rapport présente les résultats d’audit, les alertes Wazuh et un test de réponse active avec création d’une règle de blocage dans le pare-feu Windows."
+    "outcome": "Le rapport présente les résultats d’audit, les alertes Wazuh et un test de réponse active avec création d’une règle de blocage dans le pare-feu Windows.",
+    "link": "cahiers-des-charges.html#cdc-10"
   }
 ];
